@@ -85,7 +85,7 @@ It asks for your Ubuntu password and can take a while. When it finishes:
 
 | Problem | Try this |
 | --- | --- |
-| X-Plane and PX4 won't connect | Make sure X-Plane isn't paused, then click **Connect to SITL** again. Still stuck? Windows Firewall may be blocking it. Open PowerShell (Admin) and paste the line below this table. |
+| X-Plane and PX4 won't connect | Make sure X-Plane isn't paused, then click **Connect to SITL (Xplane Screen -> plugins -> PX4 X-plane)** again. Still stuck? Windows Firewall may be blocking it. Open PowerShell (Admin) and paste the line below this table. |
 | No **PX4 X-Plane** item in the Plugins menu | The `px4xplane` folder is in the wrong place. It must be directly inside `Resources\plugins`. |
 | The aircraft doesn't appear in QGroundControl | Type `hostname -I` in Ubuntu and note the first number. In QGroundControl, open **Application Settings › Comm Links › Add**, choose **UDP**, set the port to `18570`, and add that number as the server. |
 
