@@ -55,7 +55,7 @@ It asks for your Ubuntu password and can take a while. When it finishes:
    Use this exact version.
 3. Unzip it and copy the `px4xplane` folder into `X-Plane 12\Resources\plugins`.
 4. Copy [`config.ini`](xplane/config.ini) from this page into
-   `X-Plane 12\Resources\plugins\px4xplane\64`, replacing the file already there.
+   `X-Plane 12\Resources\plugins\px4xplane\64`, replacing the file already there. (Optional)
 
 ## Connect and fly (every time)
 
