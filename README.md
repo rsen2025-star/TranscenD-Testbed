@@ -35,10 +35,9 @@ flowchart LR
 
 > Tip: to paste into the Ubuntu window, right-click.
 
-**2. Install PX4.** In Ubuntu, paste these two lines. Replace `<OWNER>` with the
-GitHub account that shared this page.
+**2. Install PX4.** In Ubuntu, paste these two lines.
 ```
-git clone https://github.com/<OWNER>/Transcend_testbed.git ~/Transcend_testbed
+git clone https://github.com/rsen2025-star/TranscenD-Testbed.git ~/Transcend_testbed
 bash ~/Transcend_testbed/scripts/setup_px4.sh
 ```
 It asks for your Ubuntu password and can take a while. When it finishes:
